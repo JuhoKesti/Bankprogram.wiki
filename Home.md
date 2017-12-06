@@ -1,6 +1,5 @@
-# Home
 
-Welcome to the Bankprogram wikipage!
+# Welcome to the Bankprogram wikipage!
 
 Here you can also find the guide on how to install the program and then how to use it.
 
